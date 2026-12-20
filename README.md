@@ -8,6 +8,10 @@ This project converts the Week 3 Session 2 console number-guessing exercise into
 - The game gives a “Go higher” or “Go lower” hint after an incorrect guess.
 - The game reports a correct guess or reveals the answer when attempts run out.
 
+## Project Screenshot
+
+![Tkinter Number Guessing Game](tkinter_assignment_screenshot.png)
+
 ## Tkinter widgets used
 1. Frame — groups the application layout.
 2. Label — displays headings, instructions, and status.
